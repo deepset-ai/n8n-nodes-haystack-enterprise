@@ -96,8 +96,8 @@ By contributing, you agree that your contributions are licensed under the [MIT L
 - **test**: unit tests.
 - **contract-tests**: checks the nodes against a mock of the published Haystack Enterprise Platform
   OpenAPI spec (no credentials needed).
-- **cloud-scan**: runs n8n's community-package scanner against the built package, the
-  same checks n8n applies when a node is submitted for verification.
+- **cloud-scan**: runs n8n's community-package scanner against the built package, the same checks
+  n8n applies when a node is submitted for verification.
 - **latest-n8n**: builds and tests against the `n8n-workflow` and `n8n-core` versions that the
   latest n8n release ships.
 
