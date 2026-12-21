@@ -23,6 +23,7 @@
 		"build": "n8n-node build",
 		"build:watch": "tsc --watch",
 		"dev": "n8n-node dev",
+		"dev:docker": "node scripts/dev-docker.mjs",
 		"lint": "eslint nodes credentials package.json && eslint --config eslint.test.config.mjs test",
 		"lint:fix": "eslint nodes credentials package.json --fix && eslint --config eslint.test.config.mjs test --fix",
 		"test": "vitest run --exclude 'contract-tests/**'",

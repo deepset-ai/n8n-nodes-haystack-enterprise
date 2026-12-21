@@ -34,18 +34,26 @@ because n8n forbids lifecycle scripts in community node packages.)
 
 ## Local development
 
-Run a node in a local n8n instance with hot reload:
+Run the node in a local n8n instance. `n8n-node dev` (CLI 1.x) starts n8n in a container, so you
+need Docker or Podman running (set `CONTAINER_ENGINE=docker|podman` to pick one):
 
 ```bash
-npm run dev    # builds the node, loads it into n8n and starts n8n at http://localhost:5678
+npm run dev:docker    # builds the node, starts n8n at http://localhost:5678 and recompiles on change
 ```
 
-`npm run dev` watches for changes and hot-reloads the node. If another n8n instance is already
-running on your machine, give the dev instance its own ports:
+Use `npm run dev:docker` rather than `npm run dev`. `n8n-node dev` mounts the whole project into the
+container, including `node_modules`, and n8n then loads every `*.node.js` file in it as a node. A
+dev dependency ships such files (`@stoplight/prism-cli`, through `@jsdevtools/ono`), so n8n crashes
+on start with `require(...).isomorphic is not a constructor`. `dev:docker` runs the same container
+with `node_modules` masked by an empty folder. Switch back to `npm run dev` once n8n fixes this.
 
-```bash
-N8N_PORT=5679 N8N_RUNNERS_BROKER_PORT=5681 npm run dev
-```
+- Refresh the browser after a rebuild. If a change doesn't show up, stop the script and start it
+  again.
+- Pin the n8n version with `N8N_IMAGE`, for example
+  `N8N_IMAGE=docker.n8n.io/n8nio/n8n:<version> npm run dev:docker`.
+- Use another port with `N8N_PORT=5679 npm run dev:docker`.
+- Workflows and credentials live in the `n8n-dev-data` Docker volume. Remove it with
+  `docker volume rm n8n-dev-data` for a fresh instance.
 
 ### Linting
 
