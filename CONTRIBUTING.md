@@ -61,7 +61,7 @@ The package is n8n Cloud eligible, so `lint` runs in two passes: n8n's cloud-eli
 `npm run cloud-scan` runs the two checks n8n applies when a node is submitted for verification:
 
 1. A lint pass over the source code, ignoring `eslint-disable` comments to match n8n’s review.
-2. Scan the packed build with n8n’s community-package scanner.
+2. Scan the built package with n8n’s community-package scanner.
 
 ### Testing
 
@@ -96,7 +96,7 @@ By contributing, you agree that your contributions are licensed under the [MIT L
 - **test**: unit tests.
 - **contract-tests**: checks the nodes against a mock of the published Haystack Enterprise Platform
   OpenAPI spec (no credentials needed).
-- **cloud-scan**: runs n8n's community-package scanner against a packed build of the package, the
+- **cloud-scan**: runs n8n's community-package scanner against the built package, the
   same checks n8n applies when a node is submitted for verification.
 - **latest-n8n**: builds and tests against the `n8n-workflow` and `n8n-core` versions that the
   latest n8n release ships.
