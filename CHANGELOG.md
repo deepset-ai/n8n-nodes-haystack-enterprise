@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- The Chat Model node appears in n8n's node search again, also when the workflow has no AI nodes
+  yet. Its codex lists AI subcategories again (removed in 0.3.0), which n8n's package scanner now
+  requires. No changes to node behavior.
+
 ## 0.4.0
 
 - Removed Dynamic Client Registration from the OAuth2 credential, as required by n8n verification.
