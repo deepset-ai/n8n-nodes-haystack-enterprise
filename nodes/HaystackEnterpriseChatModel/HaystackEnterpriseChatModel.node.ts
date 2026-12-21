@@ -35,6 +35,7 @@ export class HaystackEnterpriseChatModel implements INodeType {
 		},
 		codex: {
 			categories: ['AI'],
+			subcategories: { AI: ['Language Models'] },
 			resources: {
 				primaryDocumentation: [
 					{
