@@ -2,7 +2,8 @@
 	"node": "@deepset-ai/n8n-nodes-haystack-enterprise.haystackEnterpriseChatModel",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
-	"categories": ["Development"],
+	"categories": ["AI", "Development"],
+	"subcategories": { "AI": ["Language Models"] },
 	"resources": {
 		"credentialDocumentation": [
 			{
