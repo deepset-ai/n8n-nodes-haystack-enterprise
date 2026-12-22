@@ -49,13 +49,14 @@ and the `docker.n8n.io/n8nio/n8n:latest` image (n8n 2.43.6) in December 2026. Ea
 (0.x) don't use a container. `dev:docker` runs the same container with `node_modules` masked by an
 empty folder. Switch back to `npm run dev` once n8n fixes this.
 
-- Refresh the browser after a rebuild. If a change doesn't show up, stop the script and start it
-  again.
+- The script reloads n8n after every successful compile (`POST /rest/dev/reload`), so refresh the
+  browser to see a change. Edits to icons or JSON files need `npm run build` first.
 - Pin the n8n version with `N8N_IMAGE`, for example
   `N8N_IMAGE=docker.n8n.io/n8nio/n8n:<version> npm run dev:docker`.
 - Use another port with `N8N_PORT=5679 npm run dev:docker`.
-- Workflows and credentials live in the `n8n-dev-data` Docker volume. Remove it with
-  `docker volume rm n8n-dev-data` for a fresh instance.
+- Workflows and credentials live in one Docker volume per image, named `n8n-dev-data-<image>` (n8n
+  can't go back to an older version on a database a newer one has migrated). List them with
+  `docker volume ls` and remove one with `docker volume rm <name>` for a fresh instance.
 
 ### Linting
 
