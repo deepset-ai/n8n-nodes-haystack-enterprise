@@ -45,8 +45,7 @@ export class HaystackEnterpriseAi implements INodeType {
 		},
 		usableAsTool: true,
 		codex: {
-			categories: ['AI', 'Development', 'Data & Storage'],
-			subcategories: { AI: ['Agents', 'Root Nodes'] },
+			categories: ['Development', 'Data & Storage'],
 			resources: {
 				primaryDocumentation: [
 					{
