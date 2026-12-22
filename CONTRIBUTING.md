@@ -34,17 +34,19 @@ because n8n forbids lifecycle scripts in community node packages.)
 
 ## Local development
 
-Run a node in a local n8n instance with hot reload:
+Run a node in a local n8n instance with hot reload. n8n runs in a container, so Docker or Podman
+must be running:
 
 ```bash
 npm run dev    # builds the node, loads it into n8n and starts n8n at http://localhost:5678
 ```
 
-`npm run dev` watches for changes and hot-reloads the node. If another n8n instance is already
-running on your machine, give the dev instance its own ports:
+`npm run dev` watches for changes and hot-reloads the node. If port 5678 is already in use, or to
+run a specific n8n version instead of the latest one:
 
 ```bash
-N8N_PORT=5679 N8N_RUNNERS_BROKER_PORT=5681 npm run dev
+npm run dev -- --n8n-url http://localhost:5679
+npm run dev -- --n8n-image docker.n8n.io/n8nio/n8n:2.50.17
 ```
 
 ### Linting
