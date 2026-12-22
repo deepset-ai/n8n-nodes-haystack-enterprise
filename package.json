@@ -56,7 +56,7 @@
 	"devDependencies": {
 		"@ianvs/prettier-plugin-sort-imports": "^4.7.1",
 		"@n8n/node-cli": "^1.7.3",
-		"@n8n/scan-community-package": "^1.7.2",
+		"@n8n/scan-community-package": "^0.45.3",
 		"@stoplight/prism-cli": "^5.16.0",
 		"eslint": "9.39.5",
 		"prettier": "3.10.3",

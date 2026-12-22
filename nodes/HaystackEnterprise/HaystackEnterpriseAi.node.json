@@ -2,8 +2,7 @@
 	"node": "@deepset-ai/n8n-nodes-haystack-enterprise.haystackEnterpriseAi",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
-	"categories": ["AI", "Development", "Data & Storage"],
-	"subcategories": { "AI": ["Agents", "Root Nodes"] },
+	"categories": ["Development", "Data & Storage"],
 	"resources": {
 		"credentialDocumentation": [
 			{
