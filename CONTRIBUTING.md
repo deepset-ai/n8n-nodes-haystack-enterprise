@@ -44,8 +44,10 @@ npm run dev:docker    # builds the node, starts n8n at http://localhost:5678 and
 Use `npm run dev:docker` rather than `npm run dev`. `n8n-node dev` mounts the whole project into the
 container, including `node_modules`, and n8n then loads every `*.node.js` file in it as a node. A
 dev dependency ships such files (`@stoplight/prism-cli`, through `@jsdevtools/ono`), so n8n crashes
-on start with `require(...).isomorphic is not a constructor`. `dev:docker` runs the same container
-with `node_modules` masked by an empty folder. Switch back to `npm run dev` once n8n fixes this.
+on start with `require(...).isomorphic is not a constructor`. We saw this with `@n8n/node-cli` 1.7.3
+and the `docker.n8n.io/n8nio/n8n:latest` image (n8n 2.43.6) in December 2026. Earlier CLI versions
+(0.x) don't use a container. `dev:docker` runs the same container with `node_modules` masked by an
+empty folder. Switch back to `npm run dev` once n8n fixes this.
 
 - Refresh the browser after a rebuild. If a change doesn't show up, stop the script and start it
   again.
