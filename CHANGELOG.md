@@ -1,7 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.5.0
 
+- The Haystack Enterprise AI node is now listed in the "AI" panel of n8n's node picker. No changes
+  to node behavior.
 - The Chat Model node appears in n8n's node search again, also when the workflow has no AI nodes
   yet. Its codex lists AI subcategories again (removed in 0.3.0), which n8n's package scanner now
   requires. No changes to node behavior.
