@@ -11,7 +11,10 @@ export class HaystackEnterpriseOAuth2Api implements ICredentialType {
 
 	displayName = 'Haystack Enterprise OAuth2 API';
 
-	icon = 'file:../nodes/HaystackEnterprise/haystack-enterprise-electric-blue.svg' as const;
+	icon = {
+		light: 'file:../nodes/HaystackEnterprise/haystack-enterprise-electric-blue.svg',
+		dark: 'file:../nodes/HaystackEnterprise/haystack-enterprise-electric-blue.svg',
+	} as const;
 
 	documentationUrl = 'https://github.com/deepset-ai/n8n-nodes-haystack-enterprise#credentials';
 
