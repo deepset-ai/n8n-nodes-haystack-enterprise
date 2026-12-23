@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Node and credential icons are declared as `{ light, dark }`, using the same logo for both themes,
+  to satisfy n8n's `icon-prefer-themed-variants` lint rule. No changes to node behavior.
+
 ## 0.5.0
 
 - The Haystack Enterprise AI node is now listed in the "AI" panel of n8n's node picker. No changes

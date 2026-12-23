@@ -11,7 +11,10 @@ export class HaystackEnterpriseApi implements ICredentialType {
 
 	displayName = 'Haystack Enterprise API';
 
-	icon = 'file:../nodes/HaystackEnterprise/haystack-enterprise-electric-blue.svg' as const;
+	icon = {
+		light: 'file:../nodes/HaystackEnterprise/haystack-enterprise-electric-blue.svg',
+		dark: 'file:../nodes/HaystackEnterprise/haystack-enterprise-electric-blue.svg',
+	} as const;
 
 	documentationUrl = 'https://docs.cloud.deepset.ai/docs/generate-api-key';
 
