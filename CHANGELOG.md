@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.5.1
 
 - Node and credential icons are declared as `{ light, dark }`, using the same logo for both themes,
   to satisfy n8n's `icon-prefer-themed-variants` lint rule. No changes to node behavior.
